@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<odoo>
+    <data>
+        <record id="view_1" model="ir.ui.view">
+            <field name="name">broken view
+        </record>
+    </data>

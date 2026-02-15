@@ -1,0 +1,10 @@
+/target/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Private
+todo.md
+READ.md
